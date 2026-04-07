@@ -1,0 +1,6 @@
+flask
+flask-cors
+twilio
+ollama
+sqlite3
+python-dotenv
